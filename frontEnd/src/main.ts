@@ -63,7 +63,6 @@ const headNavigationPages = [
   {path:"/information",name:"Information"},
   {path:"/addons",     name:"Addons"},
   {path:"/servers",    name:"Servers"},
-  {path:"/serverAdd",  name:"ServerAdd"},
   {path:"/blog",       name:"Blog"},
   {path:"/wiki",       name:"Wiki"},
 ]
