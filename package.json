@@ -2,7 +2,6 @@
     "name": "cubyz-website",
     "private": true,
     "scripts": {
-        "frontEnd": "npm run dev --prefix frontEnd",
         "backEnd": "npm run start --prefix backEnd",
         "build": "npm run build --prefix frontEnd",
         "start": "npm run build --prefix frontEnd && npm run start --prefix backEnd"

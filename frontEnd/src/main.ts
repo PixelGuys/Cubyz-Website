@@ -19,6 +19,7 @@ const routes = [
       { path: 'addons', component:      () => import("./pages/addons.vue") },
       { path: 'addonNew', component:    () => import("./pages/addonNew.vue") },
       { path: 'servers', component:     () => import("./pages/servers.vue") },
+      { path: 'serverAdd', component:     () => import("./pages/serverAdd.vue") },
       { path: 'blog', component:        () => import("./pages/blog.vue") },
       { path: 'forum', component:       () => import("./pages/forum.vue") },
     ]
@@ -57,11 +58,12 @@ export const router = createRouter({
 })
 
 const headNavigationPages = [
-  {path:"/",          name:"Home"},
+  {path:"/",           name:"Home"},
   {path:"/forum",      name:"Forum"},
   {path:"/information",name:"Information"},
   {path:"/addons",     name:"Addons"},
   {path:"/servers",    name:"Servers"},
+  {path:"/serverAdd",  name:"ServerAdd"},
   {path:"/blog",       name:"Blog"},
   {path:"/wiki",       name:"Wiki"},
 ]
