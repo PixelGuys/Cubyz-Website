@@ -46,7 +46,10 @@ import { computed, ref } from 'vue';
                     Installation in Four Clicks
                 </p>
                 <p>
-                    The guide can be found <a href="https://github.com/PixelGuys/Cubyz/blob/master/README.md">here</a>.
+                    The latest game release is available <a href="https://github.com/PixelGuys/Cubyz/releases">here</a>.
+                    Just scroll down to your desired version, download the compacted file and extract it anywhere in your machine.
+                    The full installation guide, with the source code and most recent dev versions can be found 
+                    <a href="https://github.com/PixelGuys/Cubyz/blob/master/README.md">here</a>.
                 </p>
             </div>
         </div>
@@ -63,15 +66,23 @@ import { computed, ref } from 'vue';
                 - Farther render distances <br>
                 - Immersive fog of all colors <br>
                 - Crystals of all colors <br>
+                - Colored lighting <br>
                 - Colored glass that filters light <br>
-                - Mod and addon friendly
+                - Mod and addon friendly <br>
             </p>
         </div>
         <div class="container">
             <p class="title">
-                Features:
+                Recent Additions
             </p>
-            TODO
+            <p>
+                - new Vulkan renderer (see other notes in highlights);
+                    - You can still use OpenGL through the launchConfig if you encounter any issues;
+                - Early macOS support (thanks to Vulkan);
+                - Hand item bobbing (can be disabled in settings);
+                - 3 more lore structures;
+                - Chalk Islands;
+            </p>
            
         </div>
 </template>
